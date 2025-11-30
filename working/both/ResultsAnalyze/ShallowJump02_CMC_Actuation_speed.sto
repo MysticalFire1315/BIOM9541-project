@@ -1,0 +1,24 @@
+ActuatorSpeeds
+version=1
+nRows=1
+nColumns=78
+inDegrees=no
+
+This file contains either the forces, speeds, or powers developed
+by the actuators of a model during a simulation.
+
+An actuator force is a generalized force, meaning that it can be either a force (N) or a torque (Nm).
+
+An actuator speed is the rate at which an actuator shortens. Depending on the actuator,
+a speed can be either a translational speed (m/s) or an angular speed (deg/s or rad/s).
+
+An actuator power (Watts) is the rate at which an actuator does work.  Positive power means
+that the actuator is delivering energy to the model; negative power means that the actuator
+is absorbing energy from the model.
+
+Units are S.I. units (second, meters, Newtons, ...)
+If the header above contains a line with 'inDegrees', this indicates whether rotational values are in degrees (yes) or radians (no).
+
+endheader
+time	glut_med1_r	glut_med2_r	glut_med3_r	bifemlh_r	bifemsh_r	sar_r	add_mag2_r	tfl_r	pect_r	grac_r	glut_max1_r	glut_max2_r	glut_max3_r	iliacus_r	psoas_r	quad_fem_r	gem_r	peri_r	rect_fem_r	vas_int_r	med_gas_r	soleus_r	tib_post_r	tib_ant_r	glut_med1_l	glut_med2_l	glut_med3_l	bifemlh_l	bifemsh_l	sar_l	add_mag2_l	tfl_l	pect_l	grac_l	glut_max1_l	glut_max2_l	glut_max3_l	iliacus_l	psoas_l	quad_fem_l	gem_l	peri_l	rect_fem_l	vas_int_l	med_gas_l	soleus_l	tib_post_l	tib_ant_l	ercspn_r	ercspn_l	intobl_r	intobl_l	extobl_r	extobl_l	FX	FY	FZ	MX	MY	MZ	hip_flexion_r_reserve	hip_adduction_r_reserve	hip_rotation_r_reserve	knee_angle_r_reserve	ankle_angle_r_reserve	subtalar_angle_r_reserve	mtp_angle_r_reserve	hip_flexion_l_reserve	hip_adduction_l_reserve	hip_rotation_l_reserve	knee_angle_l_reserve	ankle_angle_l_reserve	subtalar_angle_l_reserve	mtp_angle_l_reserve	lumbar_extension_reserve	lumbar_bending_reserve	lumbar_rotation_reserve
+     13.17000000	      0.02708949	      0.00404655	     -0.01472769	     -0.01508193	     -0.00996852	     -0.00927677	     -0.00175261	      0.01619131	     -0.00174402	     -0.01180820	     -0.00186763	     -0.00501521	     -0.01354395	      0.00336198	      0.00238653	     -0.04053273	     -0.03145025	     -0.02134924	      0.01531046	      0.01465611	     -0.01582762	     -0.00849914	     -0.00210287	      0.01078254	     -0.01674972	      0.00218028	      0.01653658	      0.01450013	     -0.01799976	     -0.03293793	      0.02546244	     -0.02939955	     -0.00375896	      0.00134743	      0.02064800	      0.02926420	      0.05128934	     -0.01975046	     -0.01893966	      0.03222301	      0.01887060	      0.01399165	      0.00534405	      0.02648668	     -0.01742466	     -0.00450729	     -0.00106387	      0.00541994	      0.02655816	      0.04760033	     -0.11293243	      0.02821731	     -0.05574804	     -0.04820587	      0.25149163	      0.25149163	      0.25149163	      0.16759894	      0.71184439	     -0.29693505	      0.01000106	     -0.00321759	     -0.83123171	     -0.29705412	     -0.23206165	      0.00354172	      0.05727435	      0.45288532	     -0.17914540	      0.54537085	     -0.54628714	     -0.11790789	     -0.00192916	      0.02620611	     -0.81847338	      0.46167531	     -0.71245285

@@ -1,0 +1,13 @@
+TendonLength
+version=1
+nRows=1
+nColumns=55
+inDegrees=no
+
+This analysis gathers basic information about muscles during a simulation (e.g., forces, tendon lengths, moment arms, etc).
+Units are S.I. units (second, meters, Newtons, ...)
+If the header above contains a line with 'inDegrees', this indicates whether rotational values are in degrees (yes) or radians (no).
+
+endheader
+time	glut_med1_r	glut_med2_r	glut_med3_r	bifemlh_r	bifemsh_r	sar_r	add_mag2_r	tfl_r	pect_r	grac_r	glut_max1_r	glut_max2_r	glut_max3_r	iliacus_r	psoas_r	quad_fem_r	gem_r	peri_r	rect_fem_r	vas_int_r	med_gas_r	soleus_r	tib_post_r	tib_ant_r	glut_med1_l	glut_med2_l	glut_med3_l	bifemlh_l	bifemsh_l	sar_l	add_mag2_l	tfl_l	pect_l	grac_l	glut_max1_l	glut_max2_l	glut_max3_l	iliacus_l	psoas_l	quad_fem_l	gem_l	peri_l	rect_fem_l	vas_int_l	med_gas_l	soleus_l	tib_post_l	tib_ant_l	ercspn_r	ercspn_l	intobl_r	intobl_l	extobl_r	extobl_l
+     13.17000000	      0.08062322	      0.05469713	      0.05461460	      0.33480147	      0.09233863	      0.10383125	      0.12177661	      0.44103808	      0.03358309	      0.13024200	      0.12746708	      0.12940647	      0.14779181	      0.10291644	      0.16489445	      0.02442957	      0.03964522	      0.11755170	      0.31984439	      0.11794168	      0.39391214	      0.27267312	      0.33522683	      0.24181132	      0.08129648	      0.05500801	      0.05478722	      0.33372912	      0.09170155	      0.10372157	      0.12167215	      0.44172943	      0.03353608	      0.12947529	      0.12751989	      0.12947035	      0.14795512	      0.10359842	      0.16612085	      0.02452591	      0.03982455	      0.11891466	      0.32212579	      0.11823541	      0.38631824	      0.26759138	      0.32975649	      0.23908177	      0.03040812	      0.03056195	      0.10079001	      0.10126921	      0.14231192	      0.14201761

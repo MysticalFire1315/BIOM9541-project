@@ -1,0 +1,8 @@
+Average Residuals:
+
+FX average = -0.469285
+FY average = 15.9504
+FZ average = 0.266839
+MX average = -65.4081
+MY average = 1.56124
+MZ average = 29.3184

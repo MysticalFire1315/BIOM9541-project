@@ -1,0 +1,12 @@
+Accelerations
+version=1
+nRows=1
+nColumns=24
+inDegrees=yes
+
+Units are S.I. units (second, meters, Newtons, ...)
+If the header above contains a line with 'inDegrees', this indicates whether rotational values are in degrees (yes) or radians (no).
+
+endheader
+time	pelvis_tilt	pelvis_list	pelvis_rotation	pelvis_tx	pelvis_ty	pelvis_tz	hip_flexion_r	hip_adduction_r	hip_rotation_r	knee_angle_r	ankle_angle_r	subtalar_angle_r	mtp_angle_r	hip_flexion_l	hip_adduction_l	hip_rotation_l	knee_angle_l	ankle_angle_l	subtalar_angle_l	mtp_angle_l	lumbar_extension	lumbar_bending	lumbar_rotation
+     13.17000000	  -2266.09838368	   1123.09081163	  -2167.94091794	    -10.50052994	    -15.19353719	      1.71656079	  -9599.74117608	   7099.55479584	  10937.29581929	  18260.60909959	 260507.46627763	 -71318.36104333	-933807.92847107	 -14750.31292234	   8602.11539903	  26059.84921528	  26741.78539177	 385686.37303176	-233751.81644350	-1407768.56277721	   -987.57464194	   2082.74018953	   2466.56766121
